@@ -1,0 +1,5 @@
+.build
+.cache
+a.out
+out/
+compile_commands.json
