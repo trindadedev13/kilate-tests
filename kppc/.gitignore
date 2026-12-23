@@ -1,0 +1,5 @@
+.build
+.cache
+a.out
+out.c
+compile_commands.json
